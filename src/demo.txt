@@ -1,0 +1,19 @@
+<div className='col-lg-4 my-4 ' >
+       <Card style={{ width: '14rem' }}>
+      <Card.Body>
+        <Card.Title>
+          <h4 className='text-dark'>Total Items: <span className='text-danger'>1</span></h4>
+          <h5 className='text-dark'>Total Amount: <span className='text-danger'>1</span></h5>
+        </Card.Title>
+       
+        <Button variant="warning">CheckOut</Button>
+      </Card.Body>
+    </Card>
+
+
+    </div>
+    <div>
+      <button className='btn text-dark ms-3' style={{backgroundColor:"red"}}>Empty Cart</button>
+      <Link to={'/'} style={{textDecoration:"none"}}>      <button className='btn text-dark ms-3' style={{backgroundColor:"green"}}>Shop More</button>
+</Link>
+    </div>
